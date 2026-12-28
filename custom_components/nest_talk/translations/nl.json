@@ -1,0 +1,43 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Inloggen bij Google",
+        "description": "Gebruik bij voorkeur een apart Google-account dat lid is van je woning in Google Home. De inloggegevens blijven in Home Assistant en gaan alleen naar Google.",
+        "menu_options": {
+          "cookie": "Browsersessie (home.nest.com)",
+          "google_home": "Google Home-token"
+        }
+      },
+      "cookie": {
+        "title": "Browsersessie",
+        "description": "Google stopt op 25 januari 2027 met home.nest.com. Daarna werkt deze methode mogelijk niet meer.",
+        "data": {
+          "issue_token": "issueToken-URL",
+          "cookie": "Cookie"
+        }
+      },
+      "google_home": {
+        "title": "Google Home-token",
+        "data": {
+          "refresh_token": "Refresh token",
+          "sso_device_id": "Apparaat-ID"
+        },
+        "data_description": {
+          "sso_device_id": "Vul het ID in dat je samen met het token kreeg."
+        }
+      }
+    },
+    "error": {
+      "invalid_issue_token": "Dit is geen URL van accounts.google.com.",
+      "invalid_cookie": "De cookie is niet compleet: SIDCC ontbreekt.",
+      "invalid_auth": "Google weigert deze inloggegevens.",
+      "cannot_connect": "Google Home is niet bereikbaar of gaf een onverwacht antwoord.",
+      "no_cameras": "Dit account ziet geen Nest-camera of -deurbel."
+    },
+    "abort": {
+      "already_configured": "Deze woning is al ingesteld.",
+      "reauth_successful": "Opnieuw ingelogd."
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Sign in to Google",
+        "description": "Preferably use a separate Google account that is a member of your home. The sign-in stays in Home Assistant and is only sent to Google.",
+        "menu_options": {
+          "cookie": "Browser session (home.nest.com)",
+          "google_home": "Google Home token"
+        }
+      },
+      "cookie": {
+        "title": "Browser session",
+        "description": "Google shuts down home.nest.com on January 25, 2027. This method may stop working then.",
+        "data": {
+          "issue_token": "issueToken-URL",
+          "cookie": "Cookie"
+        }
+      },
+      "google_home": {
+        "title": "Google Home-token",
+        "data": {
+          "refresh_token": "Refresh token",
+          "sso_device_id": "Device ID"
+        },
+        "data_description": {
+          "sso_device_id": "Enter the ID you got together with the token."
+        }
+      }
+    },
+    "error": {
+      "invalid_issue_token": "This is not a URL of accounts.google.com.",
+      "invalid_cookie": "The cookie is incomplete: SIDCC is missing.",
+      "invalid_auth": "Google rejected this sign-in.",
+      "cannot_connect": "Google Home can't be reached or gave an unexpected answer.",
+      "no_cameras": "This account can't see a Nest camera or doorbell."
+    },
+    "abort": {
+      "already_configured": "This home is already set up.",
+      "reauth_successful": "Signed in again."
+    }
+  }
+}
